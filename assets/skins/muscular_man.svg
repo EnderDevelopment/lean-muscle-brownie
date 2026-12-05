@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" shape-rendering="crispEdges">
+  <!-- Minecraft skin, 64x64 layout: shirtless muscular man, brown wavy hair, green eyes, olive skin, boxers -->
+  <rect x="0" y="0" width="64" height="64" fill="none"/>
+
+  <!-- HEAD LAYER -->
+  <!-- head top (8,0)-(16,8): hair -->
+  <rect x="8" y="0" width="8" height="8" fill="#5C3A21"/>
+  <rect x="9" y="1" width="2" height="1" fill="#6B4A2A"/>
+  <rect x="13" y="2" width="2" height="1" fill="#6B4A2A"/>
+  <rect x="10" y="4" width="3" height="1" fill="#4A2E18"/>
+  <rect x="14" y="5" width="1" height="2" fill="#6B4A2A"/>
+
+  <!-- head bottom (16,0)-(24,8): neck underside -->
+  <rect x="16" y="0" width="8" height="8" fill="#997552"/>
+  <rect x="17" y="3" width="6" height="3" fill="#B5926B"/>
+
+  <!-- head right side (0,8)-(8,16) -->
+  <rect x="0" y="8" width="8" height="8" fill="#B5926B"/>
+  <rect x="0" y="8" width="8" height="3" fill="#5C3A21"/>
+  <rect x="0" y="8" width="1" height="6" fill="#5C3A21"/>
+  <rect x="1" y="10" width="1" height="1" fill="#4A2E18"/>
+  <rect x="7" y="11" width="1" height="2" fill="#997552"/>
+
+  <!-- head front (8,8)-(16,16): face -->
+  <rect x="8" y="8" width="8" height="8" fill="#B5926B"/>
+  <rect x="8" y="8" width="8" height="2" fill="#5C3A21"/>
+  <rect x="8" y="10" width="1" height="4" fill="#5C3A21"/>
+  <rect x="15" y="10" width="1" height="4" fill="#5C3A21"/>
+  <rect x="9" y="8" width="1" height="1" fill="#6B4A2A"/>
+  <rect x="12" y="9" width="2" height="1" fill="#6B4A2A"/>
+  <rect x="9" y="10" width="2" height="1" fill="#4A2E18"/>
+  <rect x="13" y="10" width="2" height="1" fill="#4A2E18"/>
+  <!-- green eyes -->
+  <rect x="9" y="11" width="2" height="1" fill="#FFFFFF"/>
+  <rect x="10" y="11" width="1" height="1" fill="#3E7A34"/>
+  <rect x="13" y="11" width="2" height="1" fill="#FFFFFF"/>
+  <rect x="13" y="11" width="1" height="1" fill="#3E7A34"/>
+  <!-- nose + mouth -->
+  <rect x="11" y="12" width="2" height="1" fill="#997552"/>
+  <rect x="11" y="14" width="3" height="1" fill="#7A5B3D"/>
+  <!-- chin shading -->
+  <rect x="9" y="15" width="6" height="1" fill="#A8845D"/>
+
+  <!-- head left side (16,8)-(24,16) -->
+  <rect x="16" y="8" width="8" height="8" fill="#B5926B"/>
+  <rect x="16" y="8" width="8" height="3" fill="#5C3A21"/>
+  <rect x="23" y="8" width="1" height="6" fill="#5C3A21"/>
+  <rect x="22" y="10" width="1" height="1" fill="#4A2E18"/>
+  <rect x="16" y="11" width="1" height="2" fill="#997552"/>
+
+  <!-- head back (24,8)-(32,16): hair -->
+  <rect x="24" y="8" width="8" height="8" fill="#5C3A21"/>
+  <rect x="24" y="14" width="8" height="2" fill="#B5926B"/>
+  <rect x="25" y="9" width="2" height="1" fill="#6B4A2A"/>
+  <rect x="28" y="11" width="2" height="1" fill="#4A2E18"/>
+
+  <!-- HAT LAYER: hair overlay -->
+  <!-- hat top (40,0)-(48,8) -->
+  <rect x="40" y="0" width="8" height="8" fill="#5C3A21"/>
+  <rect x="41" y="1" width="2" height="1" fill="#6B4A2A"/>
+  <rect x="45" y="3" width="2" height="1" fill="#4A2E18"/>
+  <!-- hat front (40,8)-(48,16): wavy fringe over forehead -->
+  <rect x="40" y="8" width="8" height="2" fill="#5C3A21"/>
+  <rect x="40" y="10" width="2" height="1" fill="#5C3A21"/>
+  <rect x="45" y="10" width="2" height="1" fill="#5C3A21"/>
+  <rect x="42" y="10" width="1" height="1" fill="none"/>
+  <rect x="41" y="9" width="1" height="1" fill="#6B4A2A"/>
+  <rect x="44" y="9" width="1" height="1" fill="#6B4A2A"/>
+  <!-- hat sides -->
+  <rect x="32" y="8" width="8" height="3" fill="#5C3A21"/>
+  <rect x="32" y="8" width="1" height="6" fill="#5C3A21"/>
+  <rect x="48" y="8" width="8" height="3" fill="#5C3A21"/>
+  <rect x="55" y="8" width="1" height="6" fill="#5C3A21"/>
+  <!-- hat back: hair -->
+  <rect x="56" y="8" width="8" height="7" fill="#5C3A21"/>
+  <rect x="57" y="9" width="2" height="1" fill="#6B4A2A"/>
+  <rect x="60" y="12" width="2" height="1" fill="#4A2E18"/>
+
+  <!-- BODY LAYER -->
+  <!-- Torso top (20,16)-(28,20): shoulders/neck top, olive skin -->
+  <rect x="20" y="16" width="8" height="4" fill="#B5926B"/>
+  <rect x="22" y="17" width="4" height="2" fill="#A8845D"/>
+
+  <!-- Torso bottom (28,16)-(36,20): boxer waistband (front) -->
+  <rect x="28" y="16" width="8" height="4" fill="#2B3A67"/>
+  <rect x="28" y="16" width="8" height="1" fill="#1F2B4D"/>
+  <rect x="29" y="17" width="1" height="1" fill="#3D5089"/>
+
+  <!-- Torso right side (16,20)-(20,32): muscular chest side, skin -->
+  <rect x="16" y="20" width="4" height="12" fill="#B5926B"/>
+  <rect x="16" y="20" width="1" height="4" fill="#A8845D"/>
+  <!-- boxer side at bottom -->
+  <rect x="16" y="28" width="4" height="4" fill="#2B3A67"/>
+  <rect x="16" y="28" width="4" height="1" fill="#1F2B4D"/>
+
+  <!-- Torso front (20,20)-(28,32): muscular chest + abs, boxers at bottom -->
+  <rect x="20" y="20" width="8" height="12" fill="#B5926B"/>
+  <!-- pecs -->
+  <rect x="20" y="21" width="8" height="3" fill="#C29B71"/>
+  <rect x="23" y="21" width="1" height="3" fill="#A8845D"/>
+  <rect x="20" y="21" width="1" height="2" fill="#A8845D"/>
+  <rect x="27" y="21" width="1" height="2" fill="#A8845D"/>
+  <!-- abs -->
+  <rect x="22" y="25" width="4" height="1" fill="#A8845D"/>
+  <rect x="22" y="27" width="4" height="1" fill="#A8845D"/>
+  <rect x="23" y="24" width="1" height="4" fill="#A8845D"/>
+  <!-- boxers bottom 4 rows -->
+  <rect x="20" y="28" width="8" height="4" fill="#2B3A67"/>
+  <rect x="20" y="28" width="8" height="1" fill="#1F2B4D"/>
+  <rect x="23" y="29" width="2" height="1" fill="#3D5089"/>
+  <rect x="20" y="31" width="1" height="1" fill="#3D5089"/>
+  <rect x="27" y="31" width="1" height="1" fill="#3D5089"/>
+
+  <!-- Torso left side (28,20)-(32,32) -->
+  <rect x="28" y="20" width="4" height="12" fill="#B5926B"/>
+  <rect x="31" y="20" width="1" height="4" fill="#A8845D"/>
+  <rect x="28" y="28" width="4" height="4" fill="#2B3A67"/>
+  <rect x="28" y="28" width="4" height="1" fill="#1F2B4D"/>
+
+  <!-- Torso back (32,20)-(40,32): muscular back + boxers -->
+  <rect x="32" y="20" width="8" height="12" fill="#B5926B"/>
+  <rect x="33" y="21" width="2" height="4" fill="#C29B71"/>
+  <rect x="37" y="21" width="2" height="4" fill="#C29B71"/>
+  <rect x="34" y="24" width="4" height="1" fill="#A8845D"/>
+  <rect x="34" y="26" width="4" height="1" fill="#A8845D"/>
+  <rect x="32" y="28" width="8" height="4" fill="#2B3A67"/>
+  <rect x="32" y="28" width="8" height="1" fill="#1F2B4D"/>
+  <rect x="35" y="29" width="2" height="1" fill="#3D5089"/>
+
+  <!-- RIGHT ARM -->
+  <!-- arm top (44,16)-(48,20): shoulder, skin -->
+  <rect x="44" y="16" width="4" height="4" fill="#B5926B"/>
+  <!-- arm bottom (48,16)-(52,20): hand -->
+  <rect x="48" y="16" width="4" height="4" fill="#C29B71"/>
+  <!-- arm right side (40,20)-(44,32) -->
+  <rect x="40" y="20" width="4" height="12" fill="#B5926B"/>
+  <rect x="40" y="20" width="4" height="2" fill="#C29B71"/>
+  <rect x="40" y="23" width="4" height="1" fill="#A8845D"/>
+  <rect x="40" y="29" width="4" height="3" fill="#C29B71"/>
+  <!-- arm front (44,20)-(48,32): bicep + forearm -->
+  <rect x="44" y="20" width="4" height="12" fill="#B5926B"/>
+  <rect x="44" y="21" width="4" height="3" fill="#C29B71"/>
+  <rect x="44" y="24" width="4" height="1" fill="#A8845D"/>
+  <rect x="44" y="26" width="4" height="3" fill="#C29B71"/>
+  <rect x="44" y="29" width="4" height="3" fill="#C29B71"/>
+  <rect x="45" y="30" width="1" height="2" fill="#A8845D"/>
+  <!-- arm left side (48,20)-(52,32) -->
+  <rect x="48" y="20" width="4" height="12" fill="#B5926B"/>
+  <rect x="48" y="21" width="4" height="3" fill="#C29B71"/>
+  <rect x="51" y="20" width="1" height="4" fill="#A8845D"/>
+  <rect x="48" y="29" width="4" height="3" fill="#C29B71"/>
+  <!-- arm back (52,20)-(56,32) -->
+  <rect x="52" y="20" width="4" height="12" fill="#B5926B"/>
+  <rect x="52" y="21" width="4" height="3" fill="#C29B71"/>
+  <rect x="53" y="24" width="2" height="1" fill="#A8845D"/>
+  <rect x="52" y="29" width="4" height="3" fill="#C29B71"/>
+
+  <!-- LEFT ARM -->
+  <!-- arm top (36,16)-(40,20) -->
+  <rect x="36" y="16" width="4" height="4" fill="#B5926B"/>
+  <!-- arm bottom (40,16)-(44,20): hand -->
+  <rect x="40" y="16" width="4" height="4" fill="#C29B71"/>
+  <!-- arm right side (52,32)-(56,44) -->
+  <rect x="52" y="32" width="4" height="12" fill="#B5926B"/>
+  <rect x="52" y="32" width="4" height="2" fill="#C29B71"/>
+  <rect x="52" y="35" width="4" height="1" fill="#A8845D"/>
+  <rect x="52" y="41" width="4" height="3" fill="#C29B71"/>
+  <!-- arm front (56,32)-(60,44) -->
+  <rect x="56" y="32" width="4" height="12" fill="#B5926B"/>
+  <rect x="56" y="33" width="4" height="3" fill="#C29B71"/>
+  <rect x="56" y="36" width="4" height="1" fill="#A8845D"/>
+  <rect x="56" y="38" width="4" height="3" fill="#C29B71"/>
+  <rect x="56" y="41" width="4" height="3" fill="#C29B71"/>
+  <rect x="57" y="42" width="1" height="2" fill="#A8845D"/>
+  <!-- arm left side (60,32)-(64,44) -->
+  <rect x="60" y="32" width="4" height="12" fill="#B5926B"/>
+  <rect x="60" y="33" width="4" height="3" fill="#C29B71"/>
+  <rect x="63" y="32" width="1" height="4" fill="#A8845D"/>
+  <rect x="60" y="41" width="4" height="3" fill="#C29B71"/>
+  <!-- arm back (56,16)-(60,20)? No: classic layout left-arm back is (52,48)-(56,60)? keep mirrored grid (64,16)-(68,16) avoided; use (60,20)? simplified: back at (48,32)-(52,44) -->
+  <rect x="48" y="32" width="4" height="12" fill="#B5926B"/>
+  <rect x="49" y="33" width="2" height="3" fill="#C29B71"/>
+  <rect x="49" y="36" width="2" height="1" fill="#A8845D"/>
+  <rect x="48" y="41" width="4" height="3" fill="#C29B71"/>
+
+  <!-- RIGHT LEG -->
+  <!-- leg top (4,16)-(8,20): boxer leg hem -->
+  <rect x="4" y="16" width="4" height="4" fill="#2B3A67"/>
+  <rect x="4" y="16" width="4" height="1" fill="#1F2B4D"/>
+  <!-- leg bottom (8,16)-(12,20): bare foot -->
+  <rect x="8" y="16" width="4" height="4" fill="#997552"/>
+  <!-- leg right side (0,20)-(4,32) -->
+  <rect x="0" y="20" width="4" height="12" fill="#B5926B"/>
+  <rect x="0" y="20" width="4" height="4" fill="#2B3A67"/>
+  <rect x="0" y="20" width="4" height="1" fill="#1F2B4D"/>
+  <rect x="0" y="29" width="4" height="1" fill="#A8845D"/>
+  <!-- leg front (4,20)-(8,32): thigh skin + boxer top -->
+  <rect x="4" y="20" width="4" height="12" fill="#B5926B"/>
+  <rect x="4" y="20" width="4" height="4" fill="#2B3A67"/>
+  <rect x="4" y="20" width="4" height="1" fill="#1F2B4D"/>
+  <rect x="5" y="21" width="1" height="1" fill="#3D5089"/>
+  <rect x="4" y="26" width="4" height="1" fill="#A8845D"/>
+  <rect x="4" y="29" width="4" height="3" fill="#997552"/>
+  <!-- leg left side (8,20)-(12,32) -->
+  <rect x="8" y="20" width="4" height="12" fill="#B5926B"/>
+  <rect x="8" y="20" width="4" height="4" fill="#2B3A67"/>
+  <rect x="8" y="20" width="4" height="1" fill="#1F2B4D"/>
+  <rect x="11" y="20" width="1" height="4" fill="#1F2B4D"/>
+  <rect x="8" y="29" width="4" height="3" fill="#997552"/>
+  <!-- leg back (12,20)-(16,32) -->
+  <rect x="12" y="20" width="4" height="12" fill="#B5926B"/>
+  <rect x="12" y="20" width="4" height="4" fill="#2B3A67"/>
+  <rect x="12" y="20" width="4" height="1" fill="#1F2B4D"/>
+  <rect x="13" y="26" width="2" height="1" fill="#A8845D"/>
+  <rect x="12" y="29" width="4" height="3" fill="#997552"/>
+
+  <!-- LEFT LEG -->
+  <!-- leg top (20,48)-(24,52): boxer hem -->
+  <rect x="20" y="48" width="4" height="4" fill="#2B3A67"/>
+  <rect x="20" y="48" width="4" height="1" fill="#1F2B4D"/>
+  <!-- leg bottom (24,48)-(28,52): bare foot -->
+  <rect x="24" y="48" width="4" height="4" fill="#997552"/>
+  <!-- leg right side (16,52)-(20,64) -->
+  <rect x="16" y="52" width="4" height="12" fill="#B5926B"/>
+  <rect x="16" y="52" width="4" height="4" fill="#2B3A67"/>
+  <rect x="16" y="52" width="4" height="1" fill="#1F2B4D"/>
+  <rect x="16" y="61" width="4" height="1" fill="#A8845D"/>
+  <!-- leg front (20,52)-(24,64) -->
+  <rect x="20" y="52" width="4" height="12" fill="#B5926B"/>
+  <rect x="20" y="52" width="4" height="4" fill="#2B3A67"/>
+  <rect x="20" y="52" width="4" height="1" fill="#1F2B4D"/>
+  <rect x="21" y="53" width="1" height="1" fill="#3D5089"/>
+  <rect x="20" y="58" width="4" height="1" fill="#A8845D"/>
+  <rect x="20" y="61" width="4" height="3" fill="#997552"/>
+  <!-- leg left side (24,52)-(28,64) -->
+  <rect x="24" y="52" width="4" height="12" fill="#B5926B"/>
+  <rect x="24" y="52" width="4" height="4" fill="#2B3A67"/>
+  <rect x="24" y="52" width="4" height="1" fill="#1F2B4D"/>
+  <rect x="27" y="52" width="1" height="4" fill="#1F2B4D"/>
+  <rect x="24" y="61" width="4" height="3" fill="#997552"/>
+  <!-- leg back (28,52)-(32,64) -->
+  <rect x="28" y="52" width="4" height="12" fill="#B5926B"/>
+  <rect x="28" y="52" width="4" height="4" fill="#2B3A67"/>
+  <rect x="28" y="52" width="4" height="1" fill="#1F2B4D"/>
+  <rect x="29" y="58" width="2" height="1" fill="#A8845D"/>
+  <rect x="28" y="61" width="4" height="3" fill="#997552"/>
+</svg>
